@@ -1,0 +1,85 @@
+body {
+  background: radial-gradient(circle, #fff8f0, #fbe3d3);
+  font-family: 'Georgia', serif;
+  text-align: center;
+  color: #5a2a27;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #b30000;
+  margin-top: 20px;
+}
+
+.intro {
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.life-cycle {
+  position: relative;
+  margin-top: 30px;
+  overflow: hidden;
+}
+
+.life-cycle img {
+  width: 100%;
+  max-width: 900px;
+  animation: pan 30s linear infinite;
+}
+
+@keyframes pan {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-10%); }
+  50% { transform: translateX(-25%); }
+  75% { transform: translateX(-40%); }
+  100% { transform: translateX(0); }
+}
+
+.timeline {
+  width: 80%;
+  height: 8px;
+  background: #b30000;
+  margin: 20px auto;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 0%;
+  background: gold;
+  animation: progress 30s linear infinite;
+}
+
+@keyframes progress {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+
+#lifeText {
+  font-style: italic;
+  margin-top: 15px;
+  color: #5a2a27;
+  font-size: 1.1em;
+}
+
+.portrait {
+  margin: 30px auto;
+}
+
+.portrait img {
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 25px #b30000;
+}
+
+.caption {
+  font-style: italic;
+  margin-top: 10px;
+  color: #5a2a27;
+}
